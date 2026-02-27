@@ -3,68 +3,70 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
 
-<meta name="author" content="Eric Yager">
-
-
-
-<meta name="description" content="An implementation of a fun Wordle spinoff using Go.">
+  <meta name="author" content="Eric Yager">
 
 
 
-<link rel="icon" href="https://ericyager.net/favicon.ico">
+  <meta name="description" content="An implementation of a fun Wordle spinoff using Go.">
 
 
 
-<meta name="keywords" content=" eric  yager  developer  valparaiso  indianapolis ">
+  <link rel="icon" href="https://ericyager.net/favicon.ico">
 
 
 
-
-
-
-<meta property="og:title" content="Nerdle" />
-<meta property="og:description" content="An implementation of a fun Wordle spinoff using Go." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ericyager.net/project/nerdle/" /><meta property="article:section" content="project" />
-<meta property="article:published_time" content="2022-04-20T00:00:00+00:00" />
-<meta property="article:modified_time" content="2022-04-20T00:00:00+00:00" />
+  <meta name="keywords" content=" eric  yager  developer  valparaiso  indianapolis ">
 
 
 
 
-<link rel="canonical" href="https://ericyager.net/project/nerdle/">
+
+
+  <meta property="og:title" content="Nerdle" />
+  <meta property="og:description" content="An implementation of a fun Wordle spinoff using Go." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://ericyager.net/project/nerdle/" />
+  <meta property="article:section" content="project" />
+  <meta property="article:published_time" content="2022-04-20T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2022-04-20T00:00:00+00:00" />
 
 
 
-<meta itemprop="name" content="Nerdle">
-<meta itemprop="description" content="An implementation of a fun Wordle spinoff using Go."><meta itemprop="datePublished" content="2022-04-20T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2022-04-20T00:00:00+00:00" />
-<meta itemprop="wordCount" content="156">
-<meta itemprop="keywords" content="go,golang,game,command-line-app,web,server,api," />
 
-
-<link media="screen" rel="stylesheet" href='https://ericyager.net/css/common.css'>
-<link media="screen" rel="stylesheet" href='https://ericyager.net/css/content.css'>
-<link media="screen" rel="stylesheet" href='style.css'>
+  <link rel="canonical" href="https://ericyager.net/project/nerdle/">
 
 
 
-<title>Nerdle - Eric Yager</title>
+  <meta itemprop="name" content="Nerdle">
+  <meta itemprop="description" content="An implementation of a fun Wordle spinoff using Go.">
+  <meta itemprop="datePublished" content="2022-04-20T00:00:00+00:00" />
+  <meta itemprop="dateModified" content="2022-04-20T00:00:00+00:00" />
+  <meta itemprop="wordCount" content="156">
+  <meta itemprop="keywords" content="go,golang,game,command-line-app,web,server,api," />
+
+
+  <link media="screen" rel="stylesheet" href='https://ericyager.net/css/common.css'>
+  <link media="screen" rel="stylesheet" href='https://ericyager.net/css/content.css'>
+  <link media="screen" rel="stylesheet" href='style.css'>
 
 
 
-<meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="Nerdle"/>
-<meta name="twitter:description" content="An implementation of a fun Wordle spinoff using Go."/>
+  <title>Nerdle - Eric Yager</title>
 
 
 
-<link rel="stylesheet" href='https://ericyager.net/css/single.css'>
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Nerdle" />
+  <meta name="twitter:description" content="An implementation of a fun Wordle spinoff using Go." />
+
+
+
+  <link rel="stylesheet" href='https://ericyager.net/css/single.css'>
 
 
 </head>
@@ -72,144 +74,152 @@
 <body>
   <div id="wrapper">
     <header id="header">
-  <h1>
-    <a href="https://ericyager.net/">Eric Yager</a>
-  </h1>
+      <h1>
+        <a href="https://ericyager.net/">Eric Yager</a>
+      </h1>
 
-  <nav>
-    
-    <span class="nav-bar-item">
-      <a class="link" href="/">Home</a>
-    </span>
-    
-    <span class="nav-bar-item">
-      <a class="link" href="/blog/">Blog</a>
-    </span>
-    
-    <span class="nav-bar-item">
-      <a class="link" href="/project/">Projects</a>
-    </span>
-    
-    <span class="nav-bar-item">
-      <a class="link" href="/about/">About</a>
-    </span>
-    
-  </nav>
-</header>
+      <nav>
 
-    
-<main id="main" class="post">
-  
-  
-  <h1>Nerdle</h1>
-  
-  <article class="content">
-    
-    <p>You may recall in December 2021 the viral internet game Wordle, in which players try to guess a five letter word in 6 guesses. Each guess, they receive hints about the correctness of their current guess. The widespread popularity of Wordle led to many clones and spinoffs, one of which is called <a href="https://nerdlegame.com/">Nerdle</a>. In Nerdle, rather than attempting to guess a word, players attempt to guess an equation.</p>
-<p>I decided to implement my own version of Nerdle that supports equations of multiple lengths. This was my first foray into backend programming in Go. I ended up with a server that has an API endpoint for gameplay and serves a simple frontend. I also had fun implementing the equation parser in Go.</p>
-<h2 id="source-code">Source Code</h2>
-<p>The source code for this project is available on <a href="https://github.com/ejyager00/nerdle">GitHub</a>.</p>
-<h2 id="pictures">Pictures</h2>
-<p><img src="nerdleGameplay.png" alt="Playing a game of nerdle."> 
-<br>
-This is what Nerdle gameplay looks like on my implementation.</p>
-<p><img src="nerdleRulesConfig.png" alt="Options and rules of nerdle.">
-<br>
-These are the rules and options users can configure for my Nerdle.</p>
+        <span class="nav-bar-item">
+          <a class="link" href="/">Home</a>
+        </span>
 
-    
-  </article>
-  
-  <hr style="margin-top: 1em;">
-  <div>
-    <b>Keywords: </b>
-    
-    <a class="link" href='https://ericyager.net/tags/go'>#go</a>
-    
-    <a class="link" href='https://ericyager.net/tags/golang'>#golang</a>
-    
-    <a class="link" href='https://ericyager.net/tags/game'>#game</a>
-    
-    <a class="link" href='https://ericyager.net/tags/command-line-app'>#command-line-app</a>
-    
-    <a class="link" href='https://ericyager.net/tags/web'>#web</a>
-    
-    <a class="link" href='https://ericyager.net/tags/server'>#server</a>
-    
-    <a class="link" href='https://ericyager.net/tags/api'>#api</a>
-    
-  </div>
-  
-  <div class="paginator">
-    
-    <a class="link" href="https://ericyager.net/project/space-shooter/">← prev</a>
-    
-    
-    <a class="link" href="https://ericyager.net/project/lattice-paths/">next →</a>
-    
-  </div>
-  <hr style="margin-top: 1em;">
-  <div class="author-info">
-    <img src="/about/EricHeadshot.jpg" alt="Eric Yager">
-    <div>
-      <h5>Author: Eric Yager</h5>
-      <p>Eric is a computer science &amp; mathematics student and teaching assistant at Valparaiso University. 
-He is also President of Valpo&#39;s student chapter of the Association for Computing Machinery (ACM) and Vice President of Valpo&#39;s Math Club. 
-He likes to play chess (especially the bughouse variant), program in Go, and tent camp with friends.</p>
-    </div>
-  </div>
-  <hr style="margin-bottom: 1em;">
-  <div class="comment">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-</main>
+        <span class="nav-bar-item">
+          <a class="link" href="/blog/">Blog</a>
+        </span>
+
+        <span class="nav-bar-item">
+          <a class="link" href="/project/">Projects</a>
+        </span>
+
+        <span class="nav-bar-item">
+          <a class="link" href="/about/">About</a>
+        </span>
+
+      </nav>
+    </header>
+
+
+    <main id="main" class="post">
+
+
+      <h1>Nerdle</h1>
+
+      <article class="content">
+
+        <p>You may recall in December 2021 the viral internet game Wordle, in which players try to guess a five letter
+          word in 6 guesses. Each guess, they receive hints about the correctness of their current guess. The widespread
+          popularity of Wordle led to many clones and spinoffs, one of which is called <a
+            href="https://nerdlegame.com/">Nerdle</a>. In Nerdle, rather than attempting to guess a word, players
+          attempt to guess an equation.</p>
+        <p>I decided to implement my own version of Nerdle that supports equations of multiple lengths. This was my
+          first foray into backend programming in Go. I ended up with a server that has an API endpoint for gameplay and
+          serves a simple frontend. I also had fun implementing the equation parser in Go.</p>
+        <h2 id="source-code">Source Code</h2>
+        <p>The source code for this project is available on <a href="https://github.com/ejyager00/nerdle">GitHub</a>.
+        </p>
+        <h2 id="pictures">Pictures</h2>
+        <p><img src="nerdleGameplay.png" alt="Playing a game of nerdle.">
+          <br>
+          This is what Nerdle gameplay looks like on my implementation.
+        </p>
+        <p><img src="nerdleRulesConfig.png" alt="Options and rules of nerdle.">
+          <br>
+          These are the rules and options users can configure for my Nerdle.
+        </p>
+
+
+      </article>
+
+      <hr style="margin-top: 1em;">
+      <div>
+        <b>Keywords: </b>
+
+        <a class="link" href='https://ericyager.net/tags/go'>#go</a>
+
+        <a class="link" href='https://ericyager.net/tags/golang'>#golang</a>
+
+        <a class="link" href='https://ericyager.net/tags/game'>#game</a>
+
+        <a class="link" href='https://ericyager.net/tags/command-line-app'>#command-line-app</a>
+
+        <a class="link" href='https://ericyager.net/tags/web'>#web</a>
+
+        <a class="link" href='https://ericyager.net/tags/server'>#server</a>
+
+        <a class="link" href='https://ericyager.net/tags/api'>#api</a>
+
+      </div>
+
+      <div class="paginator">
+
+        <a class="link" href="https://ericyager.net/project/space-shooter/">← prev</a>
+
+
+        <a class="link" href="https://ericyager.net/project/lattice-paths/">next →</a>
+
+      </div>
+      <hr style="margin-top: 1em;">
+      <div class="author-info">
+        <img src="/about/EricHeadshot.jpg" alt="Eric Yager">
+        <div>
+          <h5>Author: Eric Yager</h5>
+          <p>Eric is a computer science &amp; mathematics student and teaching assistant at Valparaiso University.
+            He is also President of Valpo&#39;s student chapter of the Association for Computing Machinery (ACM) and
+            Vice President of Valpo&#39;s Math Club.
+            He likes to play chess (especially the bughouse variant), program in Go, and tent camp with friends.</p>
+        </div>
+      </div>
+      <hr style="margin-bottom: 1em;">
+      <div class="comment">
+
+
+
+
+
+
+      </div>
+
+    </main>
 
     <footer id="footer">
-  <div>
-    <a class="link" id="dark-mode-toggle" onclick="toggleTheme()" href="">Toggle Dark Mode</a>
-  </div>
-  <script src="https://ericyager.net/js/themetoggle.js"></script>
-  <div>
-    <span>© 2021</span> - <span>2025 Eric Yager</span>
-  </div>
+      <div>
+        <a class="link" id="dark-mode-toggle" onclick="toggleTheme()" href="">Toggle Dark Mode</a>
+      </div>
+      <script src="https://ericyager.net/js/themetoggle.js"></script>
+      <div>
+        <span>© 2021</span> - <span>2025 Eric Yager</span>
+      </div>
 
-  <div class="footnote">
-    <span><a class=link href=/about/#contact-me>Contact Me</a><br>
-Follow me on <a class=link href=https://github.com/ejyager00>GitHub</a>,
-<a class=link href=https://gitlab.com/eric.yager>GitLab</a>,
-<a class=link href=https://www.linkedin.com/in/eric-yager/>LinkedIn</a>,
-<a class=link href=https://x.com/EricYager4>X (formerly Twitter)</a>,
-<a class=link href=https://orcid.org/0000-0002-3691-7801>ORCID</a> or
-<a class=link href=/index.xml>RSS</a>.<br>
-All opinions are my own and are not necessarily shared by anyone else, including my employer.
-</span>
-  </div>
+      <div class="footnote">
+        <span><a class=link href=/about/#contact-me>Contact Me</a><br>
+          Follow me on <a class=link href=https://github.com/ejyager00>GitHub</a>,
+          <a class=link href=https://gitlab.com/eric.yager>GitLab</a>,
+          <a class=link href=https://www.linkedin.com/in/eric-yager>LinkedIn</a>,
+          <a class=link href=https://orcid.org/0000-0002-3691-7801>ORCID</a> or
+          <a class=link href=/index.xml>RSS</a>.
+        </span>
+      </div>
 
-  <div>
-    <span>Powered by
-    <a class="link" href="https://gohugo.io/">Hugo</a>
-    and the
-    <a class="link" href="https://github.com/queensferryme/hugo-theme-texify">TeXify</a>
-    theme. </span>
-  </div>
-</footer>
+      <div>
+        <span>Powered by
+          <a class="link" href="https://gohugo.io/">Hugo</a>
+          and the
+          <a class="link" href="https://github.com/queensferryme/hugo-theme-texify">TeXify</a>
+          theme. </span>
+      </div>
+    </footer>
 
   </div>
 
-  
-  
 
-  
-  
 
-  
-  
+
+
+
+
+
+
 
 </body>
 
